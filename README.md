@@ -10,7 +10,7 @@ React (Vite) + NestJS + MySQL + JWT.
 ```
 sdaasd
 ## Суулгах, ажиллуулах
-
+awdsdwd
 Wampserver-ээ асаа (MySQL ногоон байх ёстой).
 
 ### 1. Backend (terminal #1)
