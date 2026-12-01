@@ -12,7 +12,6 @@ api.interceptors.request.use((cfg) => {
   return cfg;
 });
 
-// Invalid / expired token on a protected call -> clear session and go to Login
 api.interceptors.response.use(
   (r) => r,
   (err) => {
