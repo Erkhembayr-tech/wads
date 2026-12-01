@@ -54,4 +54,4 @@ npm run dev
 - `password_hash` API response-д хэзээ ч гарахгүй
 - `/auth/login` – минутанд 10 оролдлого (429)
 - DTO validation (`class-validator`), TypeORM parameterized query, CORS тохируулга
-dwadsadwafaf
+dwadsadwafafwafeg
