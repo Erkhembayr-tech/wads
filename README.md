@@ -8,7 +8,7 @@ React (Vite) + NestJS + MySQL + JWT.
 └── server/   ← Backend (NestJS, TypeORM, JWT, Swagger)    → http://localhost:3001
                 MySQL (Wampserver, port 3306)              → database: atlas_db
 ```
-
+sdaasd
 ## Суулгах, ажиллуулах
 
 Wampserver-ээ асаа (MySQL ногоон байх ёстой).
