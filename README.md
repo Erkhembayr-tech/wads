@@ -8,9 +8,9 @@ React (Vite) + NestJS + MySQL + JWT.
 └── server/   ← Backend (NestJS, TypeORM, JWT, Swagger)    → http://localhost:3001
                 MySQL (Wampserver, port 3306)              → database: atlas_db
 ```
-sdaasd
+
 ## Суулгах, ажиллуулах
-awdsdwd
+
 Wampserver-ээ асаа (MySQL ногоон байх ёстой).
 
 ### 1. Backend (terminal #1)
@@ -54,3 +54,4 @@ npm run dev
 - `password_hash` API response-д хэзээ ч гарахгүй
 - `/auth/login` – минутанд 10 оролдлого (429)
 - DTO validation (`class-validator`), TypeORM parameterized query, CORS тохируулга
+dwadsadwafaf
